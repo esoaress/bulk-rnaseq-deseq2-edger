@@ -1,0 +1,11 @@
+package	version
+airway	1.28.0
+DESeq2	1.48.2
+edgeR	4.6.3
+limma	3.64.3
+clusterProfiler	4.16.0
+ReactomePA	1.52.0
+org.Hs.eg.db	3.21.0
+enrichplot	1.28.4
+ggplot2	4.0.2
+pheatmap	1.0.13
